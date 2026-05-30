@@ -47,10 +47,6 @@ app.post("/api", async (req, res) => {
             parts: [{ text }],
         };
 
-        // const newhist = ([...newHistory, modelMessage]);
-        // history = newhist;
-
-        console.log(JSON.stringify(history, null, 2));
         history = history.filter((message) => {
             if (message.role === "user" && message.parts[0].text.startsWith("USER CODE: ")) {
                 return false;
