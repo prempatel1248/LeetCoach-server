@@ -71,10 +71,6 @@ app.post("/api", async (req, res) => {
     });
 });
 
-app.get("/", (req, res) => {
-    console.log("Server is running on 3000 port");
-})
-
 app.listen(PORT, () => {
     console.log(`Server is running on PORT ${PORT}`);
 });
